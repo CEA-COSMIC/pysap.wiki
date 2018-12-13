@@ -203,12 +203,36 @@ All contributions should adhere to the following style guides currently implemen
 
 ## Plug-Ins
 
+Plug-ins provide application specific features using pySAP modules. These facilitate the use of pySAP for data analysis by end users.
+
 Users wishing to develop pySAP plug-ins should follow the following additional guidelines.
 
 ### Plug-In Content
+
+Plug-ins should contain...
+
+Plug-ins should not contain...
 
 ### Plug-In Style
 
 Plug-ins should respect the same style conventions used in the core pySAP code (see [Style Guide](#style-guide)). Please refer to the [Plug-In Template](./doc/plugin_template.md) for instructions on how to properly structure your plug-in.
 
 ## Examples
+
+Examples demonstrate the application of pySAP to specific data sets.
+
+Users wishing to develop pySAP examples should follow the following additional guidelines.
+
+### Example Content
+
+Examples should contain...
+
+Examples should not contain...
+
+### Example Style
+
+Examples should respect the same style conventions used in the core pySAP code (see [Style Guide](#style-guide)). Please refer to the [Example Template](./doc/example_template.md) for instructions on how to properly structure your example.
+
+### Example Data
+
+Data sets required for running pySAP examples should be stored...

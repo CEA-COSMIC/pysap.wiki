@@ -24,13 +24,13 @@ This package has been developed in collaboration between [CosmoStat](http://www.
    v. [CI Tests](#ci-tests)   
    vi. [Coverage](#coverage)  
    vii. [Style Guide](#style-guide)
-4. [Plug-Ins](#plug-ins)
-   i. [Plug-In Content](#plug-in-content)
-   ii. [Plug-In Style](#plug-in-style)
+4. [Plug-Ins](#plug-ins)  
+   i. [Plug-In Content](#plug-in-content)  
+   ii. [Plug-In Style](#plug-in-style)  
 5. [Examples](#examples)  
-   i. [Example Content](#example-content)
-   ii. [Example Style](#example-style)
-   iii. [Example Data](#example-data)
+   i. [Example Content](#example-content)  
+   ii. [Example Style](#example-style)  
+   iii. [Example Data](#example-data)  
 
 ## Introduction
 

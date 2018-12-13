@@ -203,4 +203,12 @@ All contributions should adhere to the following style guides currently implemen
 
 ## Plug-Ins
 
+Users wishing to develop pySAP plug-ins should follow the following additional guidelines.
+
+### Plug-In Content
+
+### Plug-In Style
+
+Plug-ins should respect the same style conventions used in the core pySAP code (see [Style Guide](#style-guide)). Please refer to the [Plug-In Template](./doc/plugin_template.md) for instructions on how to properly structure your plug-in.
+
 ## Examples

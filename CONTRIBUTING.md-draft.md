@@ -23,7 +23,9 @@ This package has been developed in collaboration between [CosmoStat](http://www.
    d. [Content](#content)  
    e. [CI Tests](#ci-tests)   
    f. [Coverage](#coverage)  
-   g. [Style Guide](#style-guide)  
+   g. [Style Guide](#style-guide)
+4. [Plug-Ins](#plug-ins)
+5. [Examples](#examples)  
 
 ## Introduction
 
@@ -198,3 +200,7 @@ All contributions should adhere to the following style guides currently implemen
 1. Docstrings need to be provided for all new modules, methods and classes. These should adhere to [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) standards.
 
 1. When in doubt look at the existing code for inspiration.
+
+## Plug-Ins
+
+## Examples

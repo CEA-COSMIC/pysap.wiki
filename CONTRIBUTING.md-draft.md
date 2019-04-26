@@ -2,21 +2,22 @@
 
 pySAP is a Python module for sparse data analysis that offers:
 
-- a common API for astronomical and neuroimaging datasets.
-- an accces to [Sparse2d](https://github.com/CosmoStat/Sparse2D) using a wrapping or a binding strategy.
-- a user graphical interface to play with the provided functions.
+- a common API for astronomical and neuroimaging datasets,
+- accces to [Sparse2d](https://github.com/CosmoStat/Sparse2D) using a wrappers and bindings,
+- and a user graphical interface to play with the provided functions.
 
 This package has been developed in collaboration between [CosmoStat](http://www.cosmostat.org/) and [NeuroSpin](http://joliot.cea.fr/drf/joliot/Pages/Entites_de_recherche/NeuroSpin.aspx) via the [COSMIC](http://cosmic.cosmostat.org/) project.
 
 ## Contents
 
 1. [Introduction](#introduction)  
-2. [Issues](#issues)  
+2. [Architecture](#architecture)
+3. [Issues](#issues)  
    1. [Asking Questions](#asking-questions)  
    1. [Installation Issues](#installation-issues)  
    1. [Reporting Bugs](#reporting-bugs)  
    1. [Requesting Features](#requesting-features)  
-3. [Pull Requests](#pull-requests)  
+4. [Pull Requests](#pull-requests)  
    1. [Before Making a PR](#before-making-a-pr)  
    1. [Making a PR](#making-a-pr)  
    1. [After Making a PR](#after-making-a-pr)  
@@ -24,10 +25,10 @@ This package has been developed in collaboration between [CosmoStat](http://www.
    1. [CI Tests](#ci-tests)   
    1. [Coverage](#coverage)  
    1. [Style Guide](#style-guide)
-4. [Plug-Ins](#plug-ins)  
+5. [Plug-Ins](#plug-ins)  
    1. [Plug-In Content](#plug-in-content)  
    1. [Plug-In Style](#plug-in-style)  
-5. [Examples](#examples)  
+6. [Examples](#examples)  
    1. [Example Content](#example-content)  
    1. [Example Style](#example-style)  
    1. [Example Data](#example-data)  
@@ -35,6 +36,17 @@ This package has been developed in collaboration between [CosmoStat](http://www.
 ## Introduction
 
 pySAP is fully open-source and as such users are welcome to fork, clone and/or reuse the software freely. Users wishing to contribute to the development of this package, however, are kindly requested to adhere to the following guidelines and the [code of conduct](./CODE_OF_CONDUCT.md).
+
+## Architecture
+
+For the end user PySAP is meant to be function as an all-in-one tool for image analysis, however the package itself is comprised of various independently managed repositories. Potential developers should be aware of where and how to contribute to each of these components.
+
+* **PySAP:** The core repository is primarily responsible for the user interface and the bindings/wrappers for Sparse2D.
+* **[ModOpt](https://github.com/CEA-COSMIC/ModOpt):** This package handles all of the optimisation algorithms and corresponding tools needed to solve linear inverse problems.
+* **[Sparse2D](https://github.com/CosmoStat/Sparse2D):** This package provides C++ libraries for implementing 1D, 2D and 3D wavelet decompositions of images.
+* **Plugins:** Plugins combine PySAP modules to provide application specific tools for various image analysis problems. At present the following plugins are available:  
+   * [PySAP-astro](https://github.com/CEA-COSMIC/pysap-astro): Plugin for astrophysical data.
+   * [PySAP-mri](https://github.com/CEA-COSMIC/pysap-mri): Plugin for magnetic resonance imaging data.
 
 ## Issues
 
@@ -88,9 +100,16 @@ Before making a PR, be sure to carefully read the following guidelines.
 
 The following steps should be followed before making a pull request:
 
+1. Identify the correct repository for submitting the PR.
+
+   * PR concerning interface or bindings &rarr; PySAP
+   * PR concerning optimisation algorithms &rarr; [ModOpt](https://github.com/CEA-COSMIC/ModOpt)
+   * PR concerning wavelet transforms &rarr; [Sparse2D](https://github.com/CosmoStat/Sparse2D)
+   * PR concerning a specific application &rarr; CEA-COSMIC/pysap-PLUGIN
+
 1. Log into your GitHub account or create an account if you do not already have one.
 
-1. Go to the main pySAP repository page: [https://github.com/CEA-COSMIC/pysap](https://github.com/CEA-COSMIC/pysap)
+1. Go to the relevant repository page: *e.g.* [https://github.com/CEA-COSMIC/pysap](https://github.com/CEA-COSMIC/pysap)
 
 1. Fork the repository, *i.e.* press the button on the top right with this symbol <img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/Octicons-repo-forked.svg" height="20">. This will create an independent copy of the repository on your account.
 
@@ -100,7 +119,7 @@ The following steps should be followed before making a pull request:
   git clone https://github.com/YOUR_USERNAME/pysap
 ```
 
-5. Add the original repository (*upstream*) to remote.
+1. Add the original repository (*upstream*) to remote.
 
 ```bash
   git remote add upstream https://github.com/CEA-COSMIC/pysap

@@ -250,7 +250,7 @@ If you have found a new application for PySAP you may wish to develop a new plug
 import pysap.plugins.PLUGIN-NAME
 ```
 
-4. Finally, open an issue on the PySAP repository requesting that your plugin be formally integrated. 
+4. Finally, open an [issue](#requesting-plugin-integration) on the PySAP repository requesting that your plugin be formally integrated. 
 
 ## Examples
 

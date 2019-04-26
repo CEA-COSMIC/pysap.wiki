@@ -113,13 +113,13 @@ The following steps should be followed before making a pull request:
 
 1. Fork the repository, *i.e.* press the button on the top right with this symbol <img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/Octicons-repo-forked.svg" height="20">. This will create an independent copy of the repository on your account.
 
-1. Clone your fork of pySAP.  
+1. Clone your fork of the repository. *e.g.*
 
 ```bash
   git clone https://github.com/YOUR_USERNAME/pysap
 ```
 
-1. Add the original repository (*upstream*) to remote.
+6. Add the original repository (*upstream*) to remote. *e.g.*
 
 ```bash
   git remote add upstream https://github.com/CEA-COSMIC/pysap
@@ -226,28 +226,6 @@ All contributions should adhere to the following style guides currently implemen
 1. Docstrings need to be provided for all new modules, methods and classes. These should adhere to [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) standards.
 
 1. When in doubt look at the existing code for inspiration.
-
-## Plug-Ins
-
-Plug-ins provide application specific features using pySAP modules. These facilitate the use of pySAP for data analysis by end users.
-
-Users wishing to develop pySAP plug-ins should follow the following additional guidelines.
-
-### Plug-In Content
-
-Plug-ins should contain...
-
-Plug-ins should not contain...
-
-### Plug-In Style
-
-Plug-ins should respect the same style conventions used in the core pySAP code (see [Style Guide](#style-guide)). Please refer to the [Plug-In Template](./doc/plugin_template.md) for instructions on how to properly structure your plug-in.
-
-## Examples
-
-Examples demonstrate the application of pySAP to specific data sets.
-
-Users wishing to develop pySAP examples should follow the following additional guidelines.
 
 ### Example Content
 

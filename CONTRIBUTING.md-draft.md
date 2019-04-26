@@ -17,6 +17,7 @@ This package has been developed in collaboration between [CosmoStat](http://www.
    1. [Installation Issues](#installation-issues)  
    1. [Reporting Bugs](#reporting-bugs)  
    1. [Requesting Features](#requesting-features)  
+   1. [Requesting Plugin Integration](#requesting-plugin-integration)  
 4. [Pull Requests](#pull-requests)  
    1. [Before Making a PR](#before-making-a-pr)  
    1. [Making a PR](#making-a-pr)  
@@ -25,9 +26,9 @@ This package has been developed in collaboration between [CosmoStat](http://www.
    1. [CI Tests](#ci-tests)   
    1. [Coverage](#coverage)  
    1. [Style Guide](#style-guide)
-5. [Plug-Ins](#plug-ins)  
-   1. [Plug-In Content](#plug-in-content)  
-   1. [Plug-In Style](#plug-in-style)  
+5. [Plugins](#plugins)  
+   1. [Available Plugins](#available-plugins)
+   1. [Developing a New Plugin](#developing-a-new-plugin)
 6. [Examples](#examples)  
    1. [Example Content](#example-content)  
    1. [Example Style](#example-style)  
@@ -44,9 +45,7 @@ For the end user PySAP is meant to be function as an all-in-one tool for image a
 * **PySAP:** The core repository is primarily responsible for the user interface and the bindings/wrappers for Sparse2D.
 * **[ModOpt](https://github.com/CEA-COSMIC/ModOpt):** This package handles all of the optimisation algorithms and corresponding tools needed to solve linear inverse problems.
 * **[Sparse2D](https://github.com/CosmoStat/Sparse2D):** This package provides C++ libraries for implementing 1D, 2D and 3D wavelet decompositions of images.
-* **Plugins:** Plugins combine PySAP modules to provide application specific tools for various image analysis problems. At present the following plugins are available:  
-   * [PySAP-astro](https://github.com/CEA-COSMIC/pysap-astro): Plugin for astrophysical data.
-   * [PySAP-mri](https://github.com/CEA-COSMIC/pysap-mri): Plugin for magnetic resonance imaging data.
+* **[Plugins](#plugins):** Plugins combine PySAP modules to provide application specific tools for various image analysis problems. 
 
 ## Issues
 
@@ -89,6 +88,10 @@ If you believe pySAP could be improved with the addition of extra functionality 
 In order to increase your chances of having a feature included, be sure to be as clear and specific as possible as to the properties this feature should have.
 
 These issues should include the `enhancement` label.
+
+### Requesting Plugin Integration
+
+If you have developed a new PySAP [plugin](#plugins) you can request that it be formally integrated into the package by opening an issue. Be sure to provide a link the repository where the plugin has been developed and explain the purpose of the plugin. Your request will then be reviewed and if accepted instructions will be provided on how to proceed.
 
 ## Pull Requests
 
@@ -226,6 +229,30 @@ All contributions should adhere to the following style guides currently implemen
 1. Docstrings need to be provided for all new modules, methods and classes. These should adhere to [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html) standards.
 
 1. When in doubt look at the existing code for inspiration.
+
+## Plugins
+
+### Available Plugins
+
+At present the following plugins are available:  
+   * [PySAP-astro](https://github.com/CEA-COSMIC/pysap-astro): Plugin for astrophysical data.
+   * [PySAP-mri](https://github.com/CEA-COSMIC/pysap-mri): Plugin for magnetic resonance imaging data.
+
+### Developing a New Plugin
+
+If you have found a new application for PySAP you may wish to develop a new plugin. To do so you should adhere to the following steps:
+
+1. Fork the plugin template: https://github.com/CEA-COSMIC/pysap-extplugin
+1. Rename the template to reflect the content of your plugin and add the features you want.
+1. Test your plugin locally with PySAP. You should be able to access your plugin as follows.
+
+```python
+import pysap.plugins.PLUGIN-NAME
+```
+
+4. Finally, open an issue on the PySAP repository requesting that your plugin be formally integrated. 
+
+## Examples
 
 ### Example Content
 

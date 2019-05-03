@@ -40,7 +40,7 @@ pySAP is fully open-source and as such users are welcome to fork, clone and/or r
 
 ## Architecture
 
-For the end user PySAP is meant to be function as an all-in-one tool for image analysis, however the package itself is comprised of various independently managed repositories. Potential developers should be aware of where and how to contribute to each of these components.
+For the end user PySAP is meant t function as an all-in-one tool for image analysis, however the package itself is comprised of various independently managed repositories. Potential developers should be aware of where and how to contribute to each of these components.
 
 * **PySAP:** The core repository is primarily responsible for the user interface and the bindings/wrappers for Sparse2D.
 * **[ModOpt](https://github.com/CEA-COSMIC/ModOpt):** This package handles all of the optimisation algorithms and corresponding tools needed to solve linear inverse problems.

@@ -105,7 +105,7 @@ Before making a PR, be sure to carefully read the following guidelines.
 
 The following steps should be followed before making a pull request:
 
-1. Identify the correct repository for submitting the PR.
+1. Identify the correct repository for submitting the PR. When in doubt, raise an issue.
 
    * PR concerning interface or bindings &rarr; PySAP
    * PR concerning optimisation algorithms &rarr; [ModOpt](https://github.com/CEA-COSMIC/ModOpt)

@@ -51,13 +51,13 @@ For the end user PySAP is meant to function as an all-in-one tool for image anal
 
 The easiest way to contribute to pySAP is by raising a "New issue". This will give you the opportunity to ask questions, report bugs or even request new features.
 
-Remember to use clear and descriptive titles for issues. This will help other users that encounter similar problems find quick solutions. We also ask that you read the available documentation and browse existing issues on similar topics before raising a new issue in order to avoid repetition.  
+Whenever possible, issues should be raised using one of the available [templates](https://github.com/CEA-COSMIC/pysap/issues/new/choose). This will help other users that encounter similar problems find quick solutions. We also ask that you read the available documentation and browse existing issues on similar topics before raising a new issue in order to avoid repetition.  
 
 ### Asking Questions
 
 Users are of course welcome to ask any question relating to pySAP and we will endeavour to reply as soon as possible.
 
-These issues should include the `question` label.
+These issues should raised using the "Help!" template.
 
 ### Installation Issues
 
@@ -71,7 +71,7 @@ If you encounter difficulties installing pySAP be sure to re-read the installati
 * the exact steps followed while attempting to install pySAP
 * and the error message printed or a screen capture of the terminal output.
 
-These issues should include the `help wanted` label.
+These issues should raised using the "Installation issue" template.
 
 ### Reporting Bugs
 
@@ -79,7 +79,7 @@ If you discover a bug while using pySAP please provide the same information requ
 
 If you are aware of the source of the bug we would very much appreciate if you could provide the module(s) and line number(s) affected. This will enable us to more rapidly fix the problem.
 
-These issues should include the `bug` label.
+These issues should raised using the "Bug report" template.
 
 ### Requesting Features
 
@@ -87,11 +87,13 @@ If you believe pySAP could be improved with the addition of extra functionality 
 
 In order to increase your chances of having a feature included, be sure to be as clear and specific as possible as to the properties this feature should have.
 
-These issues should include the `enhancement` label.
+These issues should raised using the "Feature request" template.
 
 ### Requesting Plugin Integration
 
 If you have developed a new PySAP [plugin](#plugins) you can request that it be formally integrated into the package by opening an issue. Be sure to provide a link the repository where the plugin has been developed and explain the purpose of the plugin. Your request will then be reviewed and if accepted instructions will be provided on how to proceed.
+
+These issues should raised using the "Plugin review" template.
 
 ## Pull Requests
 
